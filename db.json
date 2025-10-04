@@ -1,0 +1,482 @@
+{
+  "homeData": {
+    "heroImage": "/images/Kurta2.webp",
+    "secondaryImage": "/images/Second.webp",
+    "smallCards": [
+      {
+        "id": 1,
+        "image": "/images/1.webp",
+        "title": "Dresses"
+      },
+      {
+        "id": 2,
+        "image": "/images/2.webp",
+        "title": "Ethnic Wear"
+      },
+      {
+        "id": 3,
+        "image": "/images/Polo.webp",
+        "title": "T-shirts"
+      },
+      {
+        "id": 4,
+        "image": "/images/Formal.webp",
+        "title": "Formal Outfits"
+      },
+      {
+        "id": 5,
+        "image": "/images/21.webp",
+        "title": "Footwears"
+      }
+    ],
+    "thirdHeroImage": "/images/Footwear.webp",
+    "testimonials": [
+      {
+        "id": 1,
+        "image": "/images/51.jpg",
+        "name": "Aaravi Sharma",
+        "location": "New Delhi",
+        "text": "Absolutely loved the collection! The quality is top-notch and delivery was super fast.",
+        "rating": 5,
+        "borderColor": "pink-200"
+      },
+      {
+        "id": 2,
+        "image": "/images/52.jpg",
+        "name": "Sneha Patel",
+        "location": "Mumbai",
+        "text": "Great shopping experience! The outfits are trendy and fit perfectly.",
+        "rating": 5,
+        "borderColor": "orange-200"
+      },
+      {
+        "id": 3,
+        "image": "/images/53.jpg",
+        "name": "Rohitha Verma",
+        "location": "Bangalore",
+        "text": "I always shop here now! Amazing styles at affordable prices.",
+        "rating": 5,
+        "borderColor": "yellow-200"
+      }
+    ]
+  },
+  "products": [
+    {
+      "id": "1",
+      "title": "Floral Dress",
+      "price": 59,
+      "image": "/images/11.webp",
+      "description": "Beautiful floral summer dress.",
+      "stock": 10,
+      "category": "Dresses"
+    },
+    {
+      "id": "2",
+      "title": "Summer Frock",
+      "price": 120,
+      "image": "/images/12.webp",
+      "description": "Light and comfy frock for summer.",
+      "stock": 5,
+      "category": "Dresses"
+    },
+    {
+      "id": "3",
+      "title": "Casual Frock",
+      "price": 90,
+      "image": "/images/13.webp",
+      "description": "Everyday casual frock.",
+      "stock": 8,
+      "category": "Dresses"
+    },
+    {
+      "id": "4",
+      "title": "Party Frock",
+      "price": 75,
+      "image": "/images/14.webp",
+      "description": "Shimmering party frock.",
+      "stock": 3,
+      "category": "Dresses"
+    },
+    {
+      "id": "5",
+      "title": "Embroidered Kurti",
+      "price": 85,
+      "image": "/images/15.webp",
+      "description": "Elegant embroidered kurti.",
+      "stock": 12,
+      "category": "Ethnic Wear"
+    },
+    {
+      "id": "6",
+      "title": "Cotton Kurti",
+      "price": 70,
+      "image": "/images/16.webp",
+      "description": "Soft cotton kurti.",
+      "stock": 15,
+      "category": "Ethnic Wear"
+    },
+    {
+      "id": "7",
+      "title": "Designer Kurti",
+      "price": 95,
+      "image": "/images/17.webp",
+      "description": "Designer kurti with modern cuts.",
+      "stock": 6,
+      "category": "Ethnic Wear"
+    },
+    {
+      "id": "8",
+      "title": "Festive Kurti",
+      "price": 110,
+      "image": "/images/18.webp",
+      "description": "Bright festive kurti.",
+      "stock": 4,
+      "category": "Ethnic Wear"
+    },
+    {
+      "id": "9",
+      "title": "Beed Heels",
+      "price": 35,
+      "image": "/images/21.webp",
+      "description": "Comfortable beed heels.",
+      "stock": 20,
+      "category": "Footwear"
+    },
+    {
+      "id": "10",
+      "title": "Stone Heels",
+      "price": 35,
+      "image": "/images/22.webp",
+      "description": "Stylish stone heels.",
+      "stock": 10,
+      "category": "Footwear"
+    },
+    {
+      "id": "11",
+      "title": "Beige Heels",
+      "price": 35,
+      "image": "/images/23.webp",
+      "description": "Classic beige heels.",
+      "stock": 8,
+      "category": "Footwear"
+    },
+    {
+      "id": "12",
+      "title": "Formal Heels",
+      "price": 35,
+      "image": "/images/24.webp",
+      "description": "Formal heels for office.",
+      "stock": 7,
+      "category": "Footwear"
+    },
+    {
+      "id": "13",
+      "title": "Denim Jeans",
+      "price": 75,
+      "image": "/images/31.webp",
+      "description": "Slim fit denim jeans.",
+      "stock": 10,
+      "category": "Bottoms"
+    },
+    {
+      "id": "14",
+      "title": "Slim Jeans",
+      "price": 80,
+      "image": "/images/32.webp",
+      "description": "Slim fit jeans.",
+      "stock": 5,
+      "category": "Bottoms"
+    },
+    {
+      "id": "15",
+      "title": "Casual Top",
+      "price": 40,
+      "image": "/images/33.webp",
+      "description": "Everyday casual top.",
+      "stock": 12,
+      "category": "Tops"
+    },
+    {
+      "id": "16",
+      "title": "Formal Top",
+      "price": 50,
+      "image": "/images/34.webp",
+      "description": "Elegant formal top.",
+      "stock": 6,
+      "category": "Tops"
+    }
+  ],
+  "cart": [],
+  "wishlist": [
+    {
+      "id": "2",
+      "title": "Summer Frock",
+      "price": 120,
+      "image": "/images/12.webp",
+      "description": "Light and comfy frock for summer.",
+      "stock": 5,
+      "category": "Dresses"
+    },
+    {
+      "id": "10",
+      "title": "Stone Heels",
+      "price": 35,
+      "image": "/images/22.webp",
+      "description": "Stylish stone heels.",
+      "stock": 10,
+      "category": "Footwear"
+    }
+  ],
+  "orders": [
+    {
+      "id": "2ea6",
+      "items": [
+        {
+          "productId": "1",
+          "quantity": 1
+        },
+        {
+          "productId": "9",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "6cac",
+      "items": [
+        {
+          "productId": "1",
+          "quantity": 1
+        },
+        {
+          "productId": "9",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "99a4",
+      "items": [
+        {
+          "productId": "1",
+          "quantity": 1
+        },
+        {
+          "productId": "14",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "2ea8",
+      "items": [
+        {
+          "productId": "1",
+          "quantity": 1
+        },
+        {
+          "productId": "14",
+          "quantity": 1
+        },
+        {
+          "productId": "2",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "54c2",
+      "items": [
+        {
+          "id": "1",
+          "title": "Floral Dress",
+          "price": 59,
+          "image": "/images/11.webp",
+          "description": "Beautiful floral summer dress.",
+          "stock": 10,
+          "category": "Dresses",
+          "quantity": 1
+        }
+      ],
+      "date": "2025-10-04T05:08:13.101Z"
+    },
+    {
+      "id": "0ec8",
+      "items": [
+        {
+          "id": "2",
+          "title": "Summer Frock",
+          "price": 120,
+          "image": "/images/12.webp",
+          "description": "Light and comfy frock for summer.",
+          "stock": 5,
+          "category": "Dresses",
+          "quantity": 1
+        }
+      ],
+      "date": "2025-10-04T05:08:23.937Z"
+    },
+    {
+      "id": "c982",
+      "items": [
+        {
+          "id": "2",
+          "title": "Summer Frock",
+          "price": 120,
+          "image": "/images/12.webp",
+          "description": "Light and comfy frock for summer.",
+          "stock": 5,
+          "category": "Dresses",
+          "quantity": 1
+        }
+      ],
+      "date": "2025-10-04T05:15:16.926Z"
+    },
+    {
+      "id": "196e",
+      "items": [
+        {
+          "id": "1",
+          "title": "Floral Dress",
+          "price": 59,
+          "image": "/images/11.webp",
+          "description": "Beautiful floral summer dress.",
+          "stock": 10,
+          "category": "Dresses",
+          "quantity": 1
+        },
+        {
+          "id": "10",
+          "title": "Stone Heels",
+          "price": 35,
+          "image": "/images/22.webp",
+          "description": "Stylish stone heels.",
+          "stock": 10,
+          "category": "Footwear",
+          "quantity": 1
+        },
+        {
+          "id": "6",
+          "title": "Cotton Kurti",
+          "price": 70,
+          "image": "/images/16.webp",
+          "description": "Soft cotton kurti.",
+          "stock": 15,
+          "category": "Ethnic Wear",
+          "quantity": 1
+        }
+      ],
+      "date": "2025-10-04T05:20:37.601Z"
+    },
+    {
+      "id": "f559",
+      "items": [
+        {
+          "id": "2",
+          "title": "Summer Frock",
+          "price": 120,
+          "image": "/images/12.webp",
+          "description": "Light and comfy frock for summer.",
+          "stock": 5,
+          "category": "Dresses",
+          "quantity": 1
+        }
+      ],
+      "date": "2025-10-04T13:48:51.347Z"
+    },
+    {
+      "id": "5f50",
+      "items": [
+        {
+          "id": "2",
+          "title": "Summer Frock",
+          "price": 120,
+          "image": "/images/12.webp",
+          "description": "Light and comfy frock for summer.",
+          "stock": 5,
+          "category": "Dresses",
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "title": "Summer Frock",
+          "price": 120,
+          "image": "/images/12.webp",
+          "description": "Light and comfy frock for summer.",
+          "stock": 5,
+          "category": "Dresses",
+          "quantity": 1
+        }
+      ],
+      "date": "2025-10-04T13:55:26.980Z"
+    },
+    {
+      "id": "7b2f",
+      "items": [
+        {
+          "id": "2",
+          "title": "Summer Frock",
+          "price": 120,
+          "image": "/images/12.webp",
+          "description": "Light and comfy frock for summer.",
+          "stock": 5,
+          "category": "Dresses",
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "title": "Summer Frock",
+          "price": 120,
+          "image": "/images/12.webp",
+          "description": "Light and comfy frock for summer.",
+          "stock": 5,
+          "category": "Dresses",
+          "quantity": 1
+        }
+      ],
+      "date": "2025-10-04T14:13:48.015Z"
+    },
+    {
+      "id": "ba21",
+      "items": [
+        {
+          "id": "2",
+          "title": "Summer Frock",
+          "price": 120,
+          "image": "/images/12.webp",
+          "description": "Light and comfy frock for summer.",
+          "stock": 5,
+          "category": "Dresses",
+          "quantity": 1
+        }
+      ],
+      "date": "2025-10-04T14:15:26.882Z"
+    },
+    {
+      "id": "5fa7",
+      "items": [
+        {
+          "id": "10",
+          "title": "Stone Heels",
+          "price": 35,
+          "image": "/images/22.webp",
+          "description": "Stylish stone heels.",
+          "stock": 10,
+          "category": "Footwear",
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "title": "Summer Frock",
+          "price": 120,
+          "image": "/images/12.webp",
+          "description": "Light and comfy frock for summer.",
+          "stock": 5,
+          "category": "Dresses",
+          "quantity": 1
+        }
+      ],
+      "date": "2025-10-04T14:29:52.282Z"
+    }
+  ]
+}
